@@ -55,6 +55,7 @@
 - [TensorFlow Model Optimization Toolkit](https://www.tensorflow.org/model_optimization) - Tools for model pruning, quantization, and optimization to run efficiently on edge devices.
 - [ONNX Quantization](https://github.com/microsoft/onnxruntime/blob/main/docs/Quantization.md) - Tools for optimizing ONNX models through quantization for faster inference on edge hardware.
 - [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) - A high-performance deep learning inference optimizer and runtime for NVIDIA GPUs, including Jetson devices.
+- [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Estimates RAM and VRAM for local language models by quantization and context length.
 - [OctoML](https://octoml.ai/) - An automated machine learning optimization platform for deploying efficient AI models on edge hardware.
 - [TinyML](https://www.tinyml.org/) - A community and set of tools focused on running machine learning models on microcontrollers and other low-power devices.
 
