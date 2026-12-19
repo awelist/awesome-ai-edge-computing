@@ -75,6 +75,7 @@
 - [Google Coral Tutorials](https://coral.ai/docs/tutorials/) - Tutorials for running AI inference on Google Coral hardware.
 - [NVIDIA Jetson Tutorials](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) - Getting started guides and tutorials for the NVIDIA Jetson platform.
 - [PyTorch Mobile Documentation](https://pytorch.org/mobile/home/) - Official documentation for deploying PyTorch models on mobile devices.
+- [EC2-Bench](https://github.com/OpenBMB/EC2-Bench) - Open-source benchmark and evaluation harness for edge-cloud collaboration in long-horizon LLM agents across task performance, cloud cost, and privacy exposure.
 
 ## Books
 
