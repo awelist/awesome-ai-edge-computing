@@ -52,6 +52,7 @@
 
 ## Optimization Tools
 
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - Adds DFlash2 accepted-prefix state replay to SGLang for supported NVIDIA CUDA devices, including Jetson Thor.
 - [TensorFlow Model Optimization Toolkit](https://www.tensorflow.org/model_optimization) - Tools for model pruning, quantization, and optimization to run efficiently on edge devices.
 - [ONNX Quantization](https://github.com/microsoft/onnxruntime/blob/main/docs/Quantization.md) - Tools for optimizing ONNX models through quantization for faster inference on edge hardware.
 - [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) - A high-performance deep learning inference optimizer and runtime for NVIDIA GPUs, including Jetson devices.
