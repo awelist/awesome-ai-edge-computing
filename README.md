@@ -67,6 +67,7 @@
 - **Autonomous Vehicles** - Running AI models on edge devices in vehicles for real-time decision-making and navigation.
 - **[DailyVox](https://getdailyvox.com)** - On-device AI voice diary app using Apple’s native frameworks for speech recognition and NLP, demonstrating privacy-first edge AI.
 - **[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM)** - Open-source iPhone and Android app that runs LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation fully on-device, with no cloud.
+- **[roro-ondevice-anime](https://github.com/R1997h1a17/roro-ondevice-anime)** - Experimental open-source Android core for on-device anime generation on Snapdragon/Adreno using NCNN Vulkan + ONNX Runtime, with procedural GLES animation and no server. Apache-2.0.
 
 ## Learning Resources
 
