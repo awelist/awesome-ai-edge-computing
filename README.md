@@ -67,6 +67,7 @@
 - **Autonomous Vehicles** - Running AI models on edge devices in vehicles for real-time decision-making and navigation.
 - **[DailyVox](https://getdailyvox.com)** - On-device AI voice diary app using Apple’s native frameworks for speech recognition and NLP, demonstrating privacy-first edge AI.
 - **[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM)** - Open-source iPhone and Android app that runs LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation fully on-device, with no cloud.
+- **[PTALK](https://en.ptalkai.com/)** - Commercial AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.
 
 ## Learning Resources
 
