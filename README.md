@@ -32,6 +32,7 @@
 - [CosmoEdge](https://github.com/cosmo-wander-ai/cosmo-edge) - An Apache-2.0 C++17 edge video AI engine with RTSP ingestion, visual CV/VLM pipeline orchestration, alarms, structured event delivery, and NPU backends for Sophon and Rockchip.
 - [Edge Impulse SDK](https://docs.edgeimpulse.com/) - A toolkit for building, optimizing, and deploying machine learning models on edge devices.
 - [DeepC](https://deepc.ai/) - A framework for deploying deep learning models on microcontrollers and edge devices with limited resources.
+- [Local-Quen4-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) - A MIT-licensed standalone C++20 inference engine (`ggml`-free, zero Python) for running `Qwen4-35B-A3B` (`qwen4exp` 36 GB `Q4_K_M` GGUF) locally on 16 GB Apple Silicon M4/M5 Macs via `mlock` hot backbone and async NVMe SSD streaming with zero swap.
 
 ## Hardware and Accelerators
 
