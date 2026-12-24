@@ -67,7 +67,7 @@
 - **Autonomous Vehicles** - Running AI models on edge devices in vehicles for real-time decision-making and navigation.
 - **[DailyVox](https://getdailyvox.com)** - On-device AI voice diary app using Apple’s native frameworks for speech recognition and NLP, demonstrating privacy-first edge AI.
 - **[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM)** - Open-source iPhone and Android app that runs LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation fully on-device, with no cloud.
-- [Cue by Sophon](https://heycue.io/) – On-device desktop voice AI workspace for macOS and Windows using local Gemma models for speech processing (featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)).
+- **[Cue by Sophon](https://heycue.io/)** - On-device desktop voice AI workspace for macOS and Windows using local Gemma models for speech processing (featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)).
 
 ## Learning Resources
 
